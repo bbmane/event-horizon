@@ -125,6 +125,18 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206163-c5DwZdBNCXEO.jpg"
   },
   {
+    "id": "issue-79",
+    "type": "game",
+    "title": "Taenera's Offer",
+    "date": "2026-11-24",
+    "source_url": "https://store.steampowered.com/app/5486380/Taeneras_Offer/",
+    "tags": [
+      18,
+      13
+    ],
+    "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5486380/e8a546c531dade356e09b5d0b645af23108d6e7f/library_capsule_2x.jpg"
+  },
+  {
     "id": "issue-12",
     "type": "series",
     "title": "Blade Runner 2099",
