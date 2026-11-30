@@ -32,6 +32,21 @@
     "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3895110/999820a744e25bff607b7ac8cc204c8183665f59/library_capsule_2x.jpg"
   },
   {
+    "id": "issue-81",
+    "type": "game",
+    "title": "Cronos: Lazarus [DLC]",
+    "date": "2026-12-03",
+    "source_url": "https://store.steampowered.com/app/4768180/Cronos_Lazarus/",
+    "tags": [
+      1,
+      2,
+      5,
+      11,
+      18
+    ],
+    "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4768180/74faa5c626fdc5af9430485f9a8bc2bcbd9e2ba2/hero_capsule_2x.jpg?t=1793200387"
+  },
+  {
     "id": "issue-60",
     "type": "game",
     "title": "Mik",

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "issue-80",
+    "type": "movie",
+    "title": "Star Wars: Starfighter",
+    "date": "2027-05-26",
+    "source_url": "https://www.themoviedb.org/movie/1417668-star-wars-starfighter",
+    "tags": [
+      1,
+      18,
+      12,
+      13
+    ],
+    "image_url": "https://image.tmdb.org/t/p/w600_and_h900_face/2LJy4MIFK658ix4mWHYwBAS6aKv.jpg"
+  }
+]
