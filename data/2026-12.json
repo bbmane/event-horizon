@@ -1,5 +1,18 @@
 [
   {
+    "id": "issue-83",
+    "type": "game",
+    "title": "SCRAPSCRAP",
+    "date": "2026-12-01",
+    "source_url": "https://store.steampowered.com/app/5279840/SCRAPSCRAP/",
+    "tags": [
+      5,
+      11,
+      13
+    ],
+    "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5279840/7737cdbdf672c1fc14dbe7407c38e4439deecce2/library_capsule_2x.jpg"
+  },
+  {
     "id": "issue-47",
     "type": "game",
     "title": "Warhammer 40,000: Dawn of War IV",
@@ -57,6 +70,18 @@
       9
     ],
     "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2547010/2a085265ddb8fb50347f2280e4ad646cc0ba8a78/library_capsule_2x.jpg"
+  },
+  {
+    "id": "issue-82",
+    "type": "game",
+    "title": "4:AM",
+    "date": "2026-12-10",
+    "source_url": "https://store.steampowered.com/app/2537270/4AM/",
+    "tags": [
+      5,
+      13
+    ],
+    "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2537270/2ca0ed5916551ebed973b0c9f68e2101b3fe3d46/library_capsule_2x.jpg"
   },
   {
     "id": "issue-9",
