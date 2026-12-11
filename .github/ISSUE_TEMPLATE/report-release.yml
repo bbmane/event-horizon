@@ -68,12 +68,14 @@ body:
         - label: "Mecha"
         - label: "Megastructures (Dyson spheres, orbital cities)"
         - label: "Mind Control, Collective Consciousness & Telepathy"
+        - label: "Multiverses"
         - label: "Post-Apocalyptic & Alternative Histories"
+        - label: "Space Exploration"
         - label: "Space Opera & Interplanetary Warfare"
         - label: "Speculative Tech, Cybernetics, AI & Robotics"
         - label: "Steampunk & Retrofuturism"
-        - label: "Time Travel & Space Exploration"
+        - label: "Time Travel"
         - label: "Transhumanism, Post-humanism & Mind Uploading"
-        - label: "Virtual Realities, Simulation & Multiverses"
+        - label: "Virtual Realities & Simulation"
     validations:
       required: true
